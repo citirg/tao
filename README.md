@@ -4,6 +4,8 @@ Official implementation of **TAO (Titip Absen Optimization)**, a metaheuristic i
 
 ## How TAO works
 
+TAO is inspired by *titip absen*, a form of academic dishonesty in which an absent student asks a present classmate to sign the attendance list on their behalf [1]. Present students act as proxies, absent students copy a proxy's "signature", and a forgery that is too obvious is caught and sanctioned.
+
 At every iteration the population is ranked and split into three classes:
 
 | Class | Share | Behaviour |
@@ -111,6 +113,14 @@ BibTeX:
   note    = {Under review}
 }
 ```
+
+## References
+
+[1] Y. Rafita, "Analisis Faktor-Faktor yang Mempengaruhi Kecurangan Akademik (Titip Absen) pada Mahasiswa S1 Fakultas Matematika dan Ilmu Pengetahuan Alam Universitas Islam Indonesia," *Khazanah*, vol. 5, no. 2, pp. 25–37, 2012. [Online]. Available: https://journal.uii.ac.id/khazanah/article/view/3793
+
+## AI statement
+
+Generative AI tools (Claude, Anthropic) were used to assist with writing the code, tests, and documentation in this repository. The authors reviewed and verified the code and its results and take full responsibility for the content of this repository.
 
 ## License
 
